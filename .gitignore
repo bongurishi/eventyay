@@ -2,7 +2,6 @@ env/
 .venv
 .coverage
 htmlcov/
-.ropeproject
 *.sqlite3
 *.db
 *.py[cod]
@@ -66,6 +65,20 @@ deployment/data
 *.local.toml
 .secrets
 app/.env
+
+# Python
+*.py[cod]
+__pycache__/
+.mypy_cache/
+
+# Virtual environments
+env/
+.venv
+
+# IDE
+.vscode/
+.idea
+.ropeproject
 
 # Emails which are not sent out to Internet are saved here.
 dev-sent-emails
